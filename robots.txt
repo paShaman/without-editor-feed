@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://pashaman.github.io/without-editor-feed/sitemap.xml
+Sitemap: https://editor.pashaman.dev/sitemap.xml
