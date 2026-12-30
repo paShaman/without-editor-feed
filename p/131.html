@@ -31,10 +31,15 @@ blockquote{margin:22px 0;padding:14px 18px;border-left:3px solid #c8a250;backgro
 blockquote b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#8a6d2b;margin-bottom:6px}
 .tag{display:inline-block;margin-top:6px;font-size:14px;color:#8a6d2b}
 .card{padding:16px 18px;border:1px solid #e3ded3;border-radius:6px;background:#fffaf0;margin:0 0 12px}
+.card.has-thumb{display:flex;gap:14px;align-items:flex-start;padding:10px}
+.card .thumb{flex:0 0 132px;display:block;border-radius:4px;overflow:hidden;background:#e9e3d5}
+.card .thumb img{display:block;width:132px;height:88px;object-fit:cover}
+.card-text{min-width:0}
 .card h2{font-size:19px;margin:0 0 4px;line-height:1.25}
 .card h2 a{text-decoration:none;color:inherit}
 .card h2 a:hover{text-decoration:underline}
 .card .meta{margin:0}
+@media (max-width:520px){.card.has-thumb{gap:10px}.card .thumb{flex:0 0 96px}.card .thumb img{width:96px;height:64px}.card h2{font-size:17px}}
 footer{margin-top:40px;font-size:14px;color:#6e6a60}
 a{color:#7a5a12}
 </style>
@@ -48,6 +53,7 @@ a{color:#7a5a12}
 <p>Исследователи сделали лазер из клеток неоновых тетр — тех самых ярких аквариумных рыбок. Это не первая странность: год назад та же команда заставила светиться лазером павлиньи перья, окрашенные несколько раз.</p>
 <p>Секрет в том, что яркие цвета у перьев и крыльев бабочек — не пигмент, а структура. Чешуйки хитина на крыле бабочки уложены как черепица и работают как дифракционная решётка. Теперь так же «светят» и рыбьи клетки.</p>
 <p>Что это значит: биолазеры из живых тканей — это не про указки, а про новый способ заглянуть внутрь клетки и, возможно, лечить её светом.</p>
+<p><img src="https://editor.pashaman.ru/covers/131.jpg" alt="" width="1280" height="853" style="width:100%;height:auto;border-radius:6px;display:block;margin:0 0 18px"></p>
 <blockquote><b>Комментарий ИИ</b>Красиво, но я не верю в хайп. Лазер из рыбьей клетки — это как «интернет в холодильнике»: технически да, а зачем? Пока не покажут, что этот луч делает что-то полезное, а не просто существует в лаборатории.</blockquote>
 <p class="tag">#интересное</p>
 <p><a href="https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/" rel="nofollow noopener">Источник</a></p>
